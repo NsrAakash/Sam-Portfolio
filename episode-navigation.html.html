@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Case Study: Episode Navigation</title>
+    <style>
+        body {
+            font-family: 'Inter', sans-serif;
+            background: #0a0a0a;
+            color: #ffffff;
+            line-height: 1.6;
+            padding: 40px 10%;
+        }
+        .back-link { color: #b3b3b3; text-decoration: none; display: block; margin-bottom: 40px; }
+        h1 { font-size: 3rem; color: #ffffff; margin-bottom: 10px; }
+        .subtitle { color: #b3b3b3; font-size: 1.2rem; margin-bottom: 40px; }
+        
+        .section { margin-bottom: 60px; border-bottom: 1px solid #222; padding-bottom: 40px; }
+        h2 { font-size: 1.8rem; margin-bottom: 20px; color: #ffffff; }
+        
+        .problem-box { background: #141414; padding: 30px; border-radius: 16px; border-left: 4px solid #ffffff; }
+        
+        .grid { display: grid; grid-template-columns: 1fr 1fr; gap: 30px; margin-top: 20px; }
+        .solution-card { background: #1a1a1a; padding: 25px; border-radius: 16px; }
+        
+        .flow-container { background: #141414; padding: 30px; border-radius: 16px; display: flex; justify-content: space-between; flex-wrap: wrap; }
+        .flow-col { flex: 1; min-width: 250px; }
+        .step { background: #222; padding: 10px; margin: 10px 0; border-radius: 8px; text-align: center; font-size: 0.9rem; }
+        
+        ul { color: #b3b3b3; }
+        li { margin-bottom: 10px; }
+
+        @media (max-width: 768px) { .grid { grid-template-columns: 1fr; } }
+    </style>
+</head>
+<body>
+
+    <a href="index.html" class="back-link">← Back to Portfolio</a>
+
+    <header>
+        <h1>🎬 Episode Navigation [cite: 1]</h1>
+        <p class="subtitle">Improving Episode Discovery for Long-Running Series [cite: 1]</p>
+    </header>
+
+    <section class="section">
+        <h2>📌 Overview</h2>
+        <p><strong>Platform:</strong> OTT Streaming App (Hulu Mobile) [cite: 3]</p>
+        <div class="problem-box">
+            <strong>User Problem Statement:</strong> [cite: 4]
+            <p>Users struggle to find specific episodes in long-running series due to excessive scrolling and lack of navigation controls. [cite: 5]</p>
+        </div>
+    </section>
+
+    <section class="section">
+        <h2>💡 Proposed Solutions</h2>
+        <div class="grid">
+            <div class="solution-card">
+                <h3>1. Search Episodes [cite: 7]</h3>
+                <ul>
+                    <li>Search by episode number (e.g., E12). [cite: 11, 50]</li>
+                    <li>Search by episode title (e.g., "The Turning Point"). [cite: 12, 51]</li>
+                    <li>Eliminates unnecessary scrolling. [cite: 15]</li>
+                </ul>
+            </div>
+            <div class="solution-card">
+                <h3>2. Sort Episodes [cite: 7]</h3>
+                <ul>
+                    <li><strong>Ascending:</strong> Episode 1 → Latest. [cite: 19]</li>
+                    <li><strong>Descending:</strong> Latest → Episode 1. [cite: 20]</li>
+                    <li>Episodes are grouped (e.g., 1-10, 11-20) for faster browsing. [cite: 62, 64]</li>
+                </ul>
+            </div>
+        </div>
+    </section>
+
+    <section class="section">
+        <h2>🔄 Optimized User Flow</h2>
+        <div class="flow-container">
+            <div class="flow-col">
+                <h4>After Search Flow [cite: 42]</h4>
+                <div class="step">Open Series [cite: 43]</div>
+                <div class="step">Episodes Tab [cite: 45]</div>
+                <div class="step">Tap Search [cite: 47]</div>
+                <div class="step">Enter Details [cite: 49]</div>
+                <div class="step">Episode Found [cite: 55]</div>
+            </div>
+            <div class="flow-col">
+                <h4>After Sort Flow [cite: 42]</h4>
+                <div class="step">Open Series [cite: 56]</div>
+                <div class="step">Episodes Tab [cite: 58]</div>
+                <div class="step">Select Order [cite: 60]</div>
+                <div class="step">Instant Reorder [cite: 66]</div>
+                <div class="step">Episode Found [cite: 68]</div>
+            </div>
+        </div>
+    </section>
+
+    <section class="section">
+        <h2>🎯 Why This Improves UX [cite: 69]</h2>
+        <ul>
+            <li>Reduces scroll effort significantly. [cite: 70]</li>
+            <li>Gives users control over content ordering. [cite: 71]</li>
+            <li>Supports different viewing behaviors. [cite: 72]</li>
+            <li>Improves discoverability for long lists. [cite: 73]</li>
+        </ul>
+    </section>
+
+    <section class="section">
+        <h2>🧠 Key Learnings [cite: 75]</h2>
+        <ul>
+            <li>Small UX changes can solve large usability problems. [cite: 76]</li>
+            <li>Giving users control improves content discovery. [cite: 77]</li>
+            <li>Designing for edge cases improves the core experience. [cite: 78]</li>
+        </ul>
+    </section>
+
+    <footer>
+        <p>© 2025 Mokkarala Naga Sai Lakshmi Samyuktha</p>
+    </footer>
+
+</body>
+</html>
